@@ -7,6 +7,7 @@
 **Important Links**
 
 1. How to install OpenCV 3.0 
+http://www.samontab.com/web/2017/06/installing-opencv-3-2-0-with-contrib-modules-in-ubuntu-16-04-lts/
 
 **Current Team Members**
 
