@@ -8,7 +8,7 @@
 
 1. How to install OpenCV 3.0 
 
-**Team Members**
+**Current Team Members**
 
 1. Aatrayee
 2. Raagashree 
