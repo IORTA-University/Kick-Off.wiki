@@ -11,3 +11,9 @@
 http://gazebosim.org/tutorials?tut=ros_overview
 http://gazebosim.org/tutorials?tut=ros_installing
 
+**Team members currently**
+
+1. Devansh
+2. Sanuj
+3. Harsh
+
