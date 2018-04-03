@@ -15,7 +15,7 @@
 **Current team members**
 1. Joel
 2. Simran 
-
+3. Hiloni
 **Note**
 
 1. Always check which ROS version is the camera driver compatible with. 
